@@ -1,0 +1,23 @@
+<odoo>
+    <record id="account_move_form_inherit_fiscalyear_id" model="ir.ui.view">
+        <field name="name">account.move.form.inherit.fiscalyear_id</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='invoice_date']" position="after">
+                <field name="fiscalyear_id" readonly="1"/>
+            </xpath>
+        </field>
+    </record>
+	<!-- Pivot view: add Fiscal Year to the invoice report pivot 
+    <record id="account_invoice_report_pivot_inherit_fiscalyear" model="ir.ui.view">
+      <field name="name">account.move.pivot.inherit.fiscalyear</field>
+      <field name="model">account.invoice.report</field>
+      <field name="inherit_id" ref="account.view_account_invoice_report_pivot"/>
+      <field name="arch" type="xml">
+        <xpath expr="//pivot" position="inside">
+          <field name="fiscalyear_id" type="row"/>
+        </xpath>
+      </field>
+    </record> -->
+</odoo>

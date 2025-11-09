@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+*.swp
+.idea/
+.vscode/
+*.zip
+*.tar.gz
+*.egg-info/
+*.log
